@@ -2,8 +2,8 @@
   "room_info": {
     "roomId": "1-1-101",
     "displayName": "校本部-C区-1-1-101",
-    "updatedAt": "2026-12-25T01:13:55.459Z",
-    "lastCheckedAt": "2026-12-25T01:13:55.459Z"
+    "updatedAt": "2026-12-25T18:39:36.883Z",
+    "lastCheckedAt": "2026-12-25T18:39:36.883Z"
   },
   "history": [
     {"timestamp":"2026-05-29T09:45:07.727Z","room_id":"1-1-101","kWh":348,"src":"start"},
@@ -217,6 +217,7 @@
     {"timestamp":"2026-12-21T22:31:05.675Z","room_id":"1-1-101","kWh":72,"src":"change"},
     {"timestamp":"2026-12-22T22:56:38.989Z","room_id":"1-1-101","kWh":69,"src":"change"},
     {"timestamp":"2026-12-24T01:21:44.273Z","room_id":"1-1-101","kWh":54,"src":"change"},
-    {"timestamp":"2026-12-25T01:13:55.459Z","room_id":"1-1-101","kWh":26,"src":"change"}
+    {"timestamp":"2026-12-25T01:13:55.459Z","room_id":"1-1-101","kWh":26,"src":"change"},
+    {"timestamp":"2026-12-25T18:39:36.883Z","room_id":"1-1-101","kWh":200,"src":"change"}
   ]
 }
